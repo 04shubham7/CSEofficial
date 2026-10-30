@@ -1,0 +1,55 @@
+[
+  {
+    "id": "fac-01",
+    "name": "Dr. Pradeep Kumar Biswal",
+    "designation": "Head of Department, CSE",
+    "email": "hod.cse@iiitbh.ac.in",
+    "phone": "N/A",
+    "researchAreas": [
+      "Computer Science and Engineering",
+      "Innovative Research"
+    ],
+    "profileImage": "/images/faculty/pkbiswal.jpg"
+  },
+  {
+    "id": "fac-02",
+    "name": "Dr. Dilip Kumar Choubey",
+    "designation": "Assistant Professor",
+    "email": "dkchoubey.cse@iiitbh.ac.in",
+    "phone": "+91 70337-89676",
+    "researchAreas": [
+      "Data Science",
+      "Machine Learning",
+      "Bioinformatics"
+    ],
+    "profileImage": "/images/faculty/dkchoubey.jpg"
+  },
+  {
+    "id": "fac-03",
+    "name": "Dr. Babul Prasad Tewari",
+    "designation": "Assistant Professor",
+    "email": "bptewari.cse@iiitbh.ac.in",
+    "phone": "+91 6297479700",
+    "researchAreas": [
+      "Wireless Networks",
+      "Computer Communication",
+      "IoT Networks",
+      "6G Bandwidth Management"
+    ],
+    "profileImage": "/images/faculty/bptewari.jpg"
+  },
+  {
+    "id": "fac-04",
+    "name": "Dr. Om Prakash Singh",
+    "designation": "Assistant Professor",
+    "email": "opsingh.cse@iiitbh.ac.in",
+    "phone": "+91 8091769503",
+    "researchAreas": [
+      "Information Security",
+      "Image & Video Processing",
+      "Cyber Security",
+      "Digital Watermarking"
+    ],
+    "profileImage": "/images/faculty/opsingh.jpg"
+  }
+]

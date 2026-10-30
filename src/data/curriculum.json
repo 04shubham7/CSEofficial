@@ -1,0 +1,74 @@
+[
+  {
+    "semester": "Semester 1",
+    "totalCredits": 22,
+    "courses": [
+      {
+        "courseCode": "CS101",
+        "courseTitle": "Introduction to Computer Programming",
+        "credits": 4,
+        "type": "Core"
+      },
+      {
+        "courseCode": "MA101",
+        "courseTitle": "Engineering Mathematics - I",
+        "credits": 4,
+        "type": "Core"
+      },
+      {
+        "courseCode": "EC101",
+        "courseTitle": "Basic Electronics Engineering",
+        "credits": 4,
+        "type": "Core"
+      }
+    ]
+  },
+  {
+    "semester": "Semester 3",
+    "totalCredits": 24,
+    "courses": [
+      {
+        "courseCode": "CS201",
+        "courseTitle": "Data Structures and Algorithms",
+        "credits": 4,
+        "type": "Core"
+      },
+      {
+        "courseCode": "CS202",
+        "courseTitle": "Object Oriented Programming",
+        "credits": 3,
+        "type": "Core"
+      },
+      {
+        "courseCode": "CS203",
+        "courseTitle": "Database Management Systems",
+        "credits": 4,
+        "type": "Core"
+      }
+    ]
+  },
+  {
+    "semester": "Semester 5",
+    "totalCredits": 20,
+    "courses": [
+      {
+        "courseCode": "CS301",
+        "courseTitle": "Operating Systems",
+        "credits": 4,
+        "type": "Core"
+      },
+      {
+        "courseCode": "CS302",
+        "courseTitle": "Machine Learning",
+        "credits": 4,
+        "type": "Elective"
+      },
+      {
+        "courseCode": "CS303",
+        "courseTitle": "Computer Networks",
+        "credits": 4,
+        "type": "Core"
+      }
+    ]
+  }
+]
