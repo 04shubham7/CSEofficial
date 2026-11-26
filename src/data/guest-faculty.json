@@ -1,0 +1,82 @@
+[
+  {
+    "id": "guest-01",
+    "name": "Dr. Mehul Kumar",
+    "designation": "Guest Faculty",
+    "email": "mkumar.cse@iiitbh.ac.in",
+    "phone": "+91-9266933800",
+    "researchAreas": ["Computer Vision", "Deep Learning", "Machine Learning", "Data Structures", "Operating Systems"],
+    "profileImage": "https://iiitbh.ac.in/sites/default/files/inline-images/photo_0.png",
+    "cvUrl": "https://iiitbh.ac.in/sites/default/files/2026/Faculty/Mehul%20Kumar/Mehul_cv.pdf"
+  },
+  {
+    "id": "guest-02",
+    "name": "Dr. Swati Kumari",
+    "designation": "Guest Faculty",
+    "email": "skumari.cse@iiitbh.ac.in",
+    "phone": "+91-7485049880",
+    "researchAreas": ["Graph Theory", "Algorithms", "Parameterized Complexity"],
+    "profileImage": "https://iiitbh.ac.in/sites/default/files/inline-images/Pic.new_.jpg",
+    "cvUrl": "https://iiitbh.ac.in/sites/default/files/2026/Faculty/Swati%20Kumari/CV_Swati.pdf"
+  },
+  {
+    "id": "guest-03",
+    "name": "Dr. Suneel Kumar",
+    "designation": "Assistant Professor (Guest Faculty)",
+    "email": "skumar.cse@iiitbh.ac.in",
+    "phone": "+91-7985700770",
+    "researchAreas": ["Blockchain", "Database", "Crowdsourcing"],
+    "profileImage": "https://iiitbh.ac.in/sites/default/files/inline-images/s2.jpg",
+    "cvUrl": "https://iiitbh.ac.in/sites/default/files/2026/Faculty/Dr.%20Suneel%20Kumar/Dr__Suneel_Kumar_CV_IIITBH.pdf"
+  },
+  {
+    "id": "guest-04",
+    "name": "Dr. Subhayu Ghosh",
+    "designation": "Assistant Professor (Guest Faculty)",
+    "email": "sghosh.cse@iiitbh.ac.in",
+    "phone": "+91-7076539377",
+    "researchAreas": ["Audio and Speech Processing", "Biomedical Image Processing", "Explainable AI"],
+    "profileImage": "https://iiitbh.ac.in/sites/default/files/inline-images/Subhayu%20Photo.jpg",
+    "cvUrl": "https://iiitbh.ac.in/sites/default/files/2026/Faculty/SG-CV%2013-04-26.pdf"
+  },
+  {
+    "id": "guest-05",
+    "name": "Dr. Parkala Vishnu Bharadwaj Bayari",
+    "designation": "Assistant Professor (Guest Faculty)",
+    "email": "pvbbayari.cse@iiitbh.ac.in",
+    "phone": "+91-9790564320",
+    "researchAreas": ["Multimedia Security", "Multimedia Forensics", "AI Security", "Image and Video Processing"],
+    "profileImage": "https://iiitbh.ac.in/sites/default/files/inline-images/Vishnu.jpg",
+    "cvUrl": "https://iiitbh.ac.in/sites/default/files/2026/Faculty/CV_Vishnu%20%281%29.pdf"
+  },
+  {
+    "id": "guest-06",
+    "name": "Dr. Anita Chandra",
+    "designation": "Assistant Professor (Guest Faculty)",
+    "email": "anitachandra896@gmail.com",
+    "phone": "+91-8292805149",
+    "researchAreas": ["Complex Network", "Network Science", "Machine Learning", "Deep Learning", "LLMs", "Generative AI", "Computer Vision"],
+    "profileImage": "https://iiitbh.ac.in/sites/default/files/inline-images/WhatsApp%20Image%202026-09-03%20at%203.14.42%20PM.jpeg",
+    "cvUrl": "https://iiitbh.ac.in/sites/default/files/CSE-FAC/Anita_CV.pdf"
+  },
+  {
+    "id": "guest-07",
+    "name": "Mr. Sumit Raj",
+    "designation": "Assistant Professor (Guest Faculty)",
+    "email": "sraj.cse@iiitbh.ac.in",
+    "phone": "+91-7478380442",
+    "researchAreas": ["Computer Vision", "Medical Image Processing", "Multimodal Medical Image Fusion", "Deep Learning"],
+    "profileImage": "https://iiitbh.ac.in/sites/default/files/inline-images/Sumit_0.jpeg",
+    "cvUrl": "https://iiitbh.ac.in/sites/default/files/CSE-FAC/Sumit_Raj_Academic_CV.pdf"
+  },
+  {
+    "id": "guest-08",
+    "name": "Dr. Nehal Ahmad",
+    "designation": "Assistant Professor (Guest Faculty)",
+    "email": "nahmad.cse@iiitbh.ac.in",
+    "phone": "+91-9350850160",
+    "researchAreas": ["Quantum Computing", "Machine Learning", "Optimization", "RVFL", "Biomedical Applications of ML", "LLM"],
+    "profileImage": "https://iiitbh.ac.in/sites/default/files/inline-images/NEhal.jpg",
+    "cvUrl": "https://iiitbh.ac.in/sites/CV_Nehal___.pdf"
+  }
+]

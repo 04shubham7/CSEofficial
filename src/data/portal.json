@@ -1,0 +1,37 @@
+{
+  "cohorts": [
+    { "year": "2017–18", "seats": 60, "graduated": 48 },
+    { "year": "2018–19", "seats": 60, "graduated": 57 },
+    { "year": "2019–20", "seats": 66, "graduated": 61 },
+    { "year": "2020–21", "seats": 66, "graduated": 58 },
+    { "year": "2021–22", "seats": 66, "graduated": 62 },
+    { "year": "2022–23", "seats": 66, "graduated": 64 },
+    { "year": "2023–24", "seats": 66, "graduated": 63 },
+    { "year": "2024–25", "seats": 66, "graduated": 61 },
+    { "year": "2025–26", "seats": 66, "graduated": 0 }
+  ],
+  "notices": [
+    { "id": "notice-01", "date": "15 Sep 2026", "type": "Academic", "title": "B.Tech CSE curriculum and course registration", "summary": "Students are requested to review the latest curriculum structure and registration timelines through the institute portal." },
+    { "id": "notice-02", "date": "03 Sep 2026", "type": "Research", "title": "Call for student research projects", "summary": "CSE students may submit interdisciplinary project ideas in AI, networks, data, and systems to faculty mentors." },
+    { "id": "notice-03", "date": "21 Aug 2026", "type": "Department", "title": "Department seminar series announced", "summary": "A new series of talks will bring researchers and practitioners to campus for conversations around emerging computing." },
+    { "id": "notice-04", "date": "12 Aug 2026", "type": "Student", "title": "Programming and problem-solving forum", "summary": "The department is starting a peer-led forum for competitive programming, open-source contribution, and interview preparation." }
+  ],
+  "researchTracks": [
+    { "title": "Artificial Intelligence & Data Science", "summary": "Machine learning, soft computing, biomedical analytics, and intelligent decision systems.", "status": "Active" },
+    { "title": "Networks, IoT & 6G", "summary": "Wireless communication, network management, IoT architectures, and next-generation connectivity.", "status": "Active" },
+    { "title": "VLSI Testing & Computer Architecture", "summary": "Concurrent testing schemes, bridging faults, digital systems, and reliable computing.", "status": "Active" },
+    { "title": "Information & Visual Computing", "summary": "Cyber security, digital watermarking, image and video processing, graphics, and visual media.", "status": "Active" }
+  ],
+  "projects": [
+    { "title": "Soft computing for biomedical decision support", "lead": "Dr. Dilip Kumar Choubey", "status": "Completed", "year": "2024" },
+    { "title": "Concurrent testing for bridging faults in integrated circuits", "lead": "Dr. Pradeep Kumar Biswal", "status": "Completed", "year": "2023" },
+    { "title": "IoT and wireless network performance modelling", "lead": "Dr. Babul Prasad Tewari", "status": "Ongoing", "year": "2025–26" },
+    { "title": "Secure image and video communication systems", "lead": "Dr. Om Prakash Singh", "status": "Ongoing", "year": "2025–26" }
+  ],
+  "achievements": [
+    { "group": "Faculty", "year": "2024", "title": "Research publication in soft computing and ovarian cancer", "description": "Dr. Dilip Kumar Choubey contributed a review of soft computing approaches for ovarian cancer." },
+    { "group": "Faculty", "year": "2023", "title": "Research in integrated-circuit fault testing", "description": "Dr. Pradeep Kumar Biswal published work on flexible concurrent testing schemes for bridging faults." },
+    { "group": "Students", "year": "2025", "title": "Students represented across leading technology companies", "description": "CSE graduates joined organisations including Amazon, Cisco, DE Shaw, DevRev, Flipkart, Nokia, and Western Digital." },
+    { "group": "Department", "year": "2021", "title": "M.Tech Artificial Intelligence and Data Science launched", "description": "The department expanded its postgraduate offerings with a specialised programme started in 2021." }
+  ]
+}
