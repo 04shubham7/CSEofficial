@@ -1,55 +1,85 @@
-[
-  {
+[{
     "id": "fac-01",
     "name": "Dr. Pradeep Kumar Biswal",
-    "designation": "Head of Department, CSE",
-    "email": "hod.cse@iiitbh.ac.in",
-    "phone": "N/A",
+    "designation": "Assistant Professor & Head of Department",
+    "department": "Department of Computer Science & Engineering",
+    "email": "pkbiswal.cse@iiitbh.ac.in",
+    "phone": "+91-7632995200",
     "researchAreas": [
-      "Computer Science and Engineering",
-      "Innovative Research"
+      "Fault Tolerance",
+      "VLSI Testing",
+      "Quantum Computing",
+      "Discrete Event System"
     ],
-    "profileImage": "/images/faculty/pkbiswal.jpg"
+    "profileImage": "https://iiitbh.ac.in/sites/default/files/inline-images/pradeep.jpg",
+    "profileUrl": "",
+    "cvUrl": "https://iiitbh.ac.in/sites/default/files/2026/Faculty/PKB%20CV.pdf"
   },
   {
     "id": "fac-02",
     "name": "Dr. Dilip Kumar Choubey",
     "designation": "Assistant Professor",
+    "department": "Department of Computer Science & Engineering",
     "email": "dkchoubey.cse@iiitbh.ac.in",
-    "phone": "+91 70337-89676",
+    "phone": "+91-7033789676",
     "researchAreas": [
-      "Data Science",
+      "Artificial Intelligence",
       "Machine Learning",
-      "Bioinformatics"
+      "Deep Learning",
+      "Data Science",
+      "Soft Computing",
+      "Pattern Recognition",
+      "Medical Informatics",
+      "Data Mining",
+      "Database Management Systems",
+      "IoT"
     ],
-    "profileImage": "/images/faculty/dkchoubey.jpg"
+    "profileImage": "https://iiitbh.ac.in/sites/default/files/inline-images/2%20%281%29.JPG",
+    "profileUrl": "https://iiitbh.ac.in/sites/default/files/CSE-FAC/dkc/index.html",
+    "cvUrl": "https://iiitbh.ac.in/sites/default/files/Document/Dr_Dilip_CV.pdf"
   },
   {
     "id": "fac-03",
-    "name": "Dr. Babul Prasad Tewari",
-    "designation": "Assistant Professor",
-    "email": "bptewari.cse@iiitbh.ac.in",
-    "phone": "+91 6297479700",
-    "researchAreas": [
-      "Wireless Networks",
-      "Computer Communication",
-      "IoT Networks",
-      "6G Bandwidth Management"
-    ],
-    "profileImage": "/images/faculty/bptewari.jpg"
-  },
-  {
-    "id": "fac-04",
     "name": "Dr. Om Prakash Singh",
     "designation": "Assistant Professor",
+    "department": "Department of Computer Science & Engineering",
     "email": "opsingh.cse@iiitbh.ac.in",
-    "phone": "+91 8091769503",
+    "phone": "+91-8091769503",
     "researchAreas": [
       "Information Security",
-      "Image & Video Processing",
-      "Cyber Security",
-      "Digital Watermarking"
+      "Cryptography",
+      "Deep Learning",
+      "Medical Image Processing",
+      "Computer Vision"
     ],
-    "profileImage": "/images/faculty/opsingh.jpg"
+    "profileImage": "https://iiitbh.ac.in/sites/default/files/2026/Faculty/Om_Singh.jpg",
+    "profileUrl": "",
+    "cvUrl": "https://iiitbh.ac.in/sites/default/files/Document/Om%20Prakash_CV_1_.pdf"
+  },
+  
+  {
+    "id": "fac-04",
+    "name": "Dr. Thejaswini M",
+    "designation": "Assistant Professor",
+    "department": "Department of Computer Science & Engineering",
+    "email": "mthejaswini.cse@iiitbh.ac.in",
+    "phone": "",
+    "researchAreas": [
+      "Networks and Communications",
+      "Mobile Communications",
+      "Artificial Intelligence and Machine Learning",
+      "Big Data Analytics",
+      "Network Security",
+      "Cyber Security",
+      "Cryptography",
+      "Blockchain Networks",
+      "UAV Applications",
+      "Cloud Computing",
+      "Internet of Things",
+      "Future Networks (5G)"
+    ],
+    "profileImage": "https://iiitbh.ac.in/sites/default/files/inline-images/theja.jpg",
+    "profileUrl": "",
+    "cvUrl": "https://iiitbh.ac.in/sites/default/files/Document/Dr.%20Thejaswini_Updated_CV.pdf"
   }
 ]
