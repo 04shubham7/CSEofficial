@@ -1,0 +1,79 @@
+{
+  "programs": [
+    {
+      "id": "btech",
+      "title": "B.Tech",
+      "level": "Undergraduate",
+      "description": "A rigorous foundation in computing, engineering practice, and problem-solving for the digital future.",
+      "duration": "4 years",
+      "intake": "66 seats",
+      "accent": "blue"
+    },
+    {
+      "id": "mtech",
+      "title": "M.Tech",
+      "level": "Postgraduate",
+      "description": "Advanced study in Artificial Intelligence and Data Science, started in 2021.",
+      "duration": "2 years",
+      "intake": "18 seats",
+      "accent": "cyan"
+    },
+    {
+      "id": "phd",
+      "title": "Ph.D.",
+      "level": "Doctoral",
+      "description": "Research-led doctoral programme for contributing original knowledge to computer science.",
+      "duration": "3–6 years",
+      "intake": "As per availability",
+      "accent": "indigo"
+    }
+  ],
+  "academicStats": [
+    { "batch": "2017–2021", "admitted": 54, "graduated": 48, "placementRate": 82 },
+    { "batch": "2018–2022", "admitted": 62, "graduated": 57, "placementRate": 86 },
+    { "batch": "2019–2023", "admitted": 66, "graduated": 61, "placementRate": 91 }
+  ],
+  "placementStats": {
+    "label": "Class of 2026",
+    "totalOffers": "161+",
+    "companiesVisited": "130+",
+    "highestPackage": "60 LPA",
+    "averagePackage": "11.08 LPA",
+    "medianPackage": "9.00 LPA"
+  },
+  "csePlacementHighlights": [
+    { "name": "Abhijeet Awasthi", "company": "BeeHyv", "role": "Computer Science & Engineering" },
+    { "name": "Ankur Dwivedi", "company": "Buyhatke", "role": "Computer Science & Engineering" },
+    { "name": "Sudhanshu Pandey", "company": "Cisco", "role": "Computer Science & Engineering" },
+    { "name": "Ayush Mishra", "company": "DE Shaw", "role": "Computer Science & Engineering" },
+    { "name": "Chirag Sharma", "company": "DevRev", "role": "Computer Science & Engineering" },
+    { "name": "Anmol Kumar Verma", "company": "Flipkart", "role": "Computer Science & Engineering" },
+    { "name": "Aman Tripathi", "company": "Nokia", "role": "Computer Science & Engineering" },
+    { "name": "Shaikh Abdullah", "company": "Publicis Sapient", "role": "Computer Science & Engineering" },
+    { "name": "Shivam Joshi", "company": "Western Digital", "role": "Computer Science & Engineering" }
+  ],
+  "labs": [
+    { "name": "Programming Lab", "description": "Build strong foundations through hands-on programming and algorithmic thinking.", "equipment": "Modern workstations · 60 seats", "icon": "code" },
+    { "name": "DBMS Lab", "description": "Explore data modelling, database systems, and scalable information management.", "equipment": "Database servers · 40 seats", "icon": "database" },
+    { "name": "OOP Lab", "description": "Learn software design and object-oriented principles through real projects.", "equipment": "Development suites · 40 seats", "icon": "boxes" },
+    { "name": "Artificial Intelligence Lab", "description": "Experiment with machine learning, intelligent systems, and data-driven research.", "equipment": "GPU-enabled systems · 30 seats", "icon": "brain" },
+    { "name": "Compiler Design Lab", "description": "Understand language processing, compilers, and the systems beneath software.", "equipment": "Linux workstations · 30 seats", "icon": "terminal" },
+    { "name": "Computer Graphics Lab", "description": "Create visual experiences with graphics programming and interactive media.", "equipment": "Graphics workstations · 30 seats", "icon": "monitor" },
+    { "name": "Computer Networks Lab", "description": "Study connected systems, communication protocols, and network security.", "equipment": "Network simulators · 30 seats", "icon": "network" }
+  ],
+  "publications": [
+    { "id": "pub-01", "author": "Dr. Dilip Kumar Choubey", "title": "Soft Computing Approaches for Ovarian Cancer: A Review", "year": 2024, "type": "Review article" },
+    { "id": "pub-02", "author": "Dr. Pradeep Kumar Biswal", "title": "A Flexible Concurrent Testing Scheme for Non-Feedback and Feedback Bridging Faults in Integrated Circuits", "year": 2023, "type": "Research paper" }
+  ],
+  "achievements": [
+    { "year": "2023", "title": "Growing research community", "description": "Faculty research expanded across AI, data science, networks, and VLSI testing." },
+    { "year": "2022", "title": "Industry-ready learning", "description": "Students strengthened their practical skills through projects, workshops, and internships." },
+    { "year": "2021", "title": "M.Tech AI & Data Science launched", "description": "A specialised postgraduate programme began preparing researchers for intelligent systems." }
+  ],
+  "events": [
+    { "id": "event-01", "category": "FDPs", "title": "Faculty Development Programme on Emerging Computing", "date": "18–22 Dec 2023", "summary": "A focused programme exploring current tools, methods, and teaching practices in computing.", "tag": "5 days" },
+    { "id": "event-02", "category": "Projects", "title": "Student Capstone Showcase", "date": "Apr 2023", "summary": "Students presented practical solutions spanning AI, web systems, networks, and data.", "tag": "Student work" },
+    { "id": "event-03", "category": "Workshops", "title": "Hands-on Workshop on Machine Learning", "date": "Feb 2023", "summary": "An applied introduction to the machine learning lifecycle, from data preparation to evaluation.", "tag": "Hands-on" },
+    { "id": "event-04", "category": "Expert Lectures", "title": "Research Directions in Intelligent Systems", "date": "Nov 2022", "summary": "An expert conversation on building impactful, responsible, and reproducible AI research.", "tag": "Guest lecture" }
+  ]
+}
