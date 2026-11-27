@@ -91,7 +91,7 @@ export default function ResearchPage() {
     <div className="portal-page">
       <SiteHeader variant="dark" />
 
-      <main>
+      <main id="main-content">
         <PageHero
           eyebrow="Research & scholarship"
           title="Questions worth"
@@ -261,7 +261,17 @@ export default function ResearchPage() {
                 </article>
               ))
             ) : (
-              <div className="empty-state">No publications match your search.</div>
+              <div className="empty-state">
+                No publications match your search.{" "}
+                <button
+                  type="button"
+                  className="text-link"
+                  style={{ background: "transparent", border: 0, cursor: "pointer", marginTop: 0 }}
+                  onClick={() => setPubSearch("")}
+                >
+                  Clear search
+                </button>
+              </div>
             )}
           </div>
 

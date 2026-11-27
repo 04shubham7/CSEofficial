@@ -169,7 +169,7 @@ export default function FacultyDirectory() {
     <div className="portal-page">
       <SiteHeader variant="dark" />
 
-      <main>
+      <main id="main-content">
         <PageHero
           eyebrow="People of CSE"
           title="Faculty &"

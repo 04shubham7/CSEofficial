@@ -43,7 +43,7 @@ export default function AchievementsPage() {
     <div className="portal-page">
       <SiteHeader variant="dark" />
 
-      <main>
+      <main id="main-content">
         <PageHero
           eyebrow="A record of contribution"
           title="Milestones"
@@ -100,6 +100,7 @@ export default function AchievementsPage() {
                   <button
                     type="button"
                     className="interactive-row-btn"
+                    aria-expanded={isSelected}
                     onClick={() => setSelectedTitle(isSelected ? "" : achievement.id)}
                   >
                     <div className="achievement-icon">
@@ -114,6 +115,13 @@ export default function AchievementsPage() {
                     </div>
                     <CheckCircle2 color="var(--gold-dark)" size={20} />
                   </button>
+                  {isSelected && (
+                    <div className="row-expanded-panel">
+                      Category: <strong>{achievement.group}</strong> · Recorded year:{" "}
+                      <strong>{achievement.year}</strong> · Department of Computer Science &amp; Engineering,
+                      IIIT Bhagalpur.
+                    </div>
+                  )}
                 </article>
               );
             })}
