@@ -49,6 +49,9 @@ export function SiteHeader({ variant = "dark" }: { variant?: "overlay" | "dark" 
 
   return (
     <>
+      <a href="#main-content" className="skip-link">
+        Skip to main content
+      </a>
       <header className={`site-header ${variant === "dark" ? "site-header-solid" : ""}`}>
         <Link href="/" className="institute-brand">
           <img src="/images/logo.png" alt="IIIT Bhagalpur logo" width="66" height="66" />
