@@ -682,109 +682,6 @@ em {
   transition: transform 0.25s;
 }
 
-.program-item.is-expanded .program-arrow {
-  transform: rotate(180deg);
-}
-
-.program-drawer {
-  padding: 8px 22px 30px 84px;
-  animation: fade-slide 0.22s ease;
-}
-
-.program-meta-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 12px 24px;
-  padding: 14px 18px;
-  background: rgb(255 255 255 / 0.05);
-  border-left: 3px solid var(--gold);
-  font-size: 13px;
-  color: #dddbe0;
-}
-
-.program-meta-bar span strong {
-  color: var(--gold);
-}
-
-.curriculum-box {
-  margin-top: 20px;
-}
-
-.curriculum-tabs {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 16px;
-}
-
-.curriculum-tab {
-  padding: 9px 16px;
-  border: 1px solid rgb(255 255 255 / 0.22);
-  background: transparent;
-  color: #c9c5ce;
-  font-size: 12px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.2s;
-}
-
-.curriculum-tab.is-active,
-.curriculum-tab:hover {
-  background: var(--gold);
-  border-color: var(--gold);
-  color: var(--ink);
-}
-
-.course-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
-}
-
-.course-card {
-  padding: 16px;
-  background: rgb(255 255 255 / 0.04);
-  border: 1px solid rgb(255 255 255 / 0.12);
-}
-
-.course-card-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 8px;
-}
-
-.course-code {
-  color: var(--gold);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-}
-
-.course-badge {
-  font-size: 10px;
-  padding: 3px 8px;
-  border: 1px solid rgb(255 255 255 / 0.2);
-  color: #dddbe0;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-}
-
-.course-card h4 {
-  margin: 0 0 8px;
-  font-family: Georgia, serif;
-  font-size: 1.05rem;
-  font-weight: 400;
-  color: white;
-}
-
-.course-card small {
-  color: #a7a3ac;
-  font-size: 12px;
-}
-
 /* ---------- Image Break ---------- */
 .image-break {
   position: relative;
@@ -2423,7 +2320,6 @@ em {
   .engagement-grid,
   .leadership-grid,
   .project-grid,
-  .course-grid,
   .portal-directory-grid,
   .research-track-grid {
     grid-template-columns: 1fr;
@@ -2443,9 +2339,6 @@ em {
   .program-row p,
   .program-row strong {
     display: none;
-  }
-  .program-drawer {
-    padding: 8px 12px 24px;
   }
   .stat-grid {
     grid-template-columns: repeat(2, 1fr);
