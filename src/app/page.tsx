@@ -89,7 +89,7 @@ export default function Home() {
     <div className="tnp-site">
       <SiteHeader variant="overlay" />
 
-      <main>
+      <main id="main-content">
         <section className="editorial-hero">
           <img
             src={assets.hero}
@@ -427,7 +427,19 @@ export default function Home() {
               ))}
             </div>
             {filteredPlacements.length === 0 && (
-              <p style={{ color: "#c1bdc6", marginTop: "24px" }}>No matching placement records found.</p>
+              <div style={{ marginTop: "24px", display: "flex", alignItems: "center", gap: "16px" }}>
+                <p style={{ color: "#c1bdc6", margin: 0 }}>No matching placement records found.</p>
+                <button
+                  type="button"
+                  className="filter-pill is-active"
+                  onClick={() => {
+                    setSelectedCompany("All");
+                    setPlacementSearch("");
+                  }}
+                >
+                  Reset filter
+                </button>
+              </div>
             )}
           </div>
         </section>
