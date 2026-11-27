@@ -64,7 +64,7 @@ export default function NoticesPage() {
     <div className="portal-page">
       <SiteHeader variant="dark" />
 
-      <main>
+      <main id="main-content">
         <PageHero
           eyebrow="Department updates"
           title="Notices &"
@@ -108,6 +108,10 @@ export default function NoticesPage() {
                 onChange={(e) => setQuery(e.target.value)}
               />
             </label>
+          </div>
+
+          <div className="section-label" style={{ marginBottom: "16px" }}>
+            Showing {filteredNotices.length} of {allNotices.length} notices
           </div>
 
           <div className="notice-list">
@@ -162,7 +166,21 @@ export default function NoticesPage() {
           </div>
 
           {filteredNotices.length === 0 && (
-            <div className="empty-state">No notices match your selected filter or search.</div>
+            <div className="empty-state">
+              No notices match your selected filter or search.{" "}
+              <button
+                type="button"
+                className="text-link"
+                style={{ background: "transparent", border: 0, cursor: "pointer", marginTop: 0 }}
+                onClick={() => {
+                  setSelectedType("All");
+                  setImportantOnly(false);
+                  setQuery("");
+                }}
+              >
+                Reset filters
+              </button>
+            </div>
           )}
 
           <div className="notice-source">

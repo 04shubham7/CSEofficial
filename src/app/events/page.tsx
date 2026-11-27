@@ -34,7 +34,7 @@ export default function EventsPage() {
     <div className="portal-page">
       <SiteHeader variant="dark" />
 
-      <main>
+      <main id="main-content">
         <PageHero
           eyebrow="Seminars · workshops · FDPs"
           title="Ideas in"
@@ -106,6 +106,10 @@ export default function EventsPage() {
             </label>
           </div>
 
+          <div className="section-label" style={{ marginBottom: "16px" }}>
+            Showing {filteredEvents.length} of {departmentData.events.length} events
+          </div>
+
           <div className="event-list">
             {filteredEvents.map((event) => {
               const isOpen = expandedEventId === event.id;
@@ -153,7 +157,20 @@ export default function EventsPage() {
           </div>
 
           {filteredEvents.length === 0 && (
-            <div className="empty-state">No department events match your filter.</div>
+            <div className="empty-state">
+              No department events match your filter.{" "}
+              <button
+                type="button"
+                className="text-link"
+                style={{ background: "transparent", border: 0, cursor: "pointer", marginTop: 0 }}
+                onClick={() => {
+                  setSelectedCategory("All");
+                  setQuery("");
+                }}
+              >
+                Reset filters
+              </button>
+            </div>
           )}
         </section>
 
